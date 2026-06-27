@@ -1,0 +1,34 @@
+{
+  "rules": {
+    "devices": {
+      "$deviceId": {
+        // Anyone can read device status (needed for presence detection)
+        ".read": true,
+        // Only the device itself should write, but since we don't have auth
+        // in Phase 5, allow all writes. Add Firebase Auth in production.
+        ".write": true
+      }
+    },
+
+    "calls": {
+      // Index by calleeId so we can query incoming calls efficiently
+      ".indexOn": ["calleeId", "timestamp"],
+
+      "$callId": {
+        // Anyone can read a call record (needed for status polling)
+        ".read": true,
+        // Anyone can create/update a call record
+        // In production, restrict writes to caller/callee using Firebase Auth
+        ".write": true,
+
+        // Validate the call record structure
+        ".validate": "newData.hasChildren(['callId', 'callerId', 'calleeId', 'status'])",
+
+        "status": {
+          // Only allow valid status values
+          ".validate": "newData.val() === 'ringing' || newData.val() === 'accepted' || newData.val() === 'rejected' || newData.val() === 'ended'"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Microphone for voice capture -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+
+    <!-- Network for UDP streaming + Firebase signaling -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Vibration for incoming calls -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <uses-feature
+        android:name="android.hardware.microphone"
+        android:required="true" />
+
+    <application
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SecureVoice"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:usesCleartextTraffic="true"
+        android:allowBackup="false"
+        android:fullBackupContent="false">
+
+        <!-- Main activity with bottom nav — launcher -->
+        <activity
+            android:name="com.securevoice.ui.MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Incoming call screen (fullscreen overlay) -->
+        <activity
+            android:name="com.securevoice.ui.IncomingCallActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SecureVoice.IncomingCall"
+            android:screenOrientation="portrait"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true" />
+
+        <!-- Active call screen -->
+        <activity
+            android:name="com.securevoice.ui.ActiveCallActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Integration test (debug only) -->
+        <activity
+            android:name="com.securevoice.ui.IntegrationTestActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+
+        <!-- Network test (debug only) -->
+        <activity
+            android:name="com.securevoice.ui.NetworkTestActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+
+        <!-- Loopback test (debug only) -->
+        <activity
+            android:name="com.securevoice.ui.LoopbackTestActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+
+    </application>
+
+</manifest>

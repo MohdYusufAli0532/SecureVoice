@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/md_theme_dark_surface"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Incoming call icon -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📞"
+        android:textSize="64sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/incoming_call_title"
+        android:textColor="@color/md_theme_dark_onSurface"
+        android:textSize="24sp"
+        android:fontFamily="sans-serif-medium" />
+
+    <!-- Caller ID -->
+    <TextView
+        android:id="@+id/incoming_caller_id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="monospace"
+        android:textColor="#58A6FF"
+        android:textSize="22sp" />
+
+    <!-- Fingerprint hint -->
+    <TextView
+        android:id="@+id/incoming_fingerprint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="@color/md_theme_dark_onSurfaceVariant"
+        android:textSize="14sp"
+        android:fontFamily="monospace" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Accept / Reject buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_marginBottom="48dp">
+
+        <!-- Reject -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_reject_call"
+            android:layout_width="140dp"
+            android:layout_height="64dp"
+            android:layout_marginEnd="24dp"
+            android:text="@string/btn_reject"
+            android:textSize="18sp"
+            app:backgroundTint="@color/call_reject"
+            app:cornerRadius="32dp" />
+
+        <!-- Accept -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_accept_call"
+            android:layout_width="140dp"
+            android:layout_height="64dp"
+            android:text="@string/btn_accept"
+            android:textSize="18sp"
+            app:backgroundTint="@color/call_accept"
+            app:cornerRadius="32dp" />
+    </LinearLayout>
+
+</LinearLayout>

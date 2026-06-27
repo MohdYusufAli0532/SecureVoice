@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Network security config for Phase 3.
+    Allows cleartext (unencrypted) traffic over the local network.
+    This is required for raw UDP audio streaming during testing.
+    In production, all audio is AES-256-GCM encrypted at the application
+    layer, so transport-level encryption is not strictly necessary for
+    local-network testing.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

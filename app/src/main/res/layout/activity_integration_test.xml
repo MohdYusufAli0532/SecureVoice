@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Layout for IntegrationTestActivity — full encrypted VoIP call UI.
+    Dark-themed with a prominent mode indicator.
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <!-- ── Header ─────────────────────────────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="🔒 SecureVoice"
+            android:textColor="#E6EDF3"
+            android:textSize="28sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="sans-serif-light"
+            android:text="Encrypted VoIP Call"
+            android:textColor="#8B949E"
+            android:textSize="14sp" />
+
+        <!-- ── Mode indicator (big, prominent) ────────────────────────── -->
+        <LinearLayout
+            android:id="@+id/mode_indicator_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/mode_indicator_background"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/mode_indicator_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:text="⏳ Waiting…"
+                android:textColor="#8B949E"
+                android:textSize="28sp" />
+
+        </LinearLayout>
+
+        <!-- ── Key fingerprint ────────────────────────────────────────── -->
+        <TextView
+            android:id="@+id/integration_fingerprint_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="monospace"
+            android:text="🔑 Key: --------"
+            android:textColor="#58A6FF"
+            android:textSize="14sp"
+            android:visibility="gone" />
+
+        <!-- ── Passphrase input ───────────────────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Shared passphrase (leave empty for no encryption)"
+            android:textColor="#8B949E"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/integration_passphrase_input"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/input_background"
+            android:fontFamily="monospace"
+            android:hint="Enter shared passphrase"
+            android:importantForAutofill="no"
+            android:inputType="textPassword"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="#E6EDF3"
+            android:textColorHint="#484F58"
+            android:textSize="16sp" />
+
+        <!-- ── Peer IP input ──────────────────────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Peer IP address"
+            android:textColor="#8B949E"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/integration_peer_ip_input"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/input_background"
+            android:fontFamily="monospace"
+            android:hint="192.168.1.100"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="#E6EDF3"
+            android:textColorHint="#484F58"
+            android:textSize="16sp" />
+
+        <!-- ── Port input ─────────────────────────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Port"
+            android:textColor="#8B949E"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/integration_port_input"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/input_background"
+            android:fontFamily="monospace"
+            android:hint="5004"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="#E6EDF3"
+            android:textColorHint="#484F58"
+            android:textSize="16sp" />
+
+        <!-- ── Call / Hangup buttons ──────────────────────────────────── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_call"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_call_background"
+                android:fontFamily="sans-serif-medium"
+                android:text="📞  Call"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp" />
+
+            <Button
+                android:id="@+id/btn_hangup"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_stop_background"
+                android:enabled="false"
+                android:fontFamily="sans-serif-medium"
+                android:text="📵  Hang Up"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp" />
+
+        </LinearLayout>
+
+        <!-- ── Mute button ────────────────────────────────────────────── -->
+        <Button
+            android:id="@+id/btn_mute"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/btn_mute_background"
+            android:enabled="false"
+            android:fontFamily="sans-serif-medium"
+            android:text="🎤  Mute"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+        <!-- ── Status ─────────────────────────────────────────────────── -->
+        <TextView
+            android:id="@+id/integration_status_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:fontFamily="sans-serif"
+            android:text="Ready"
+            android:textColor="#8B949E"
+            android:textSize="16sp" />
+
+        <!-- ── Live stats ─────────────────────────────────────────────── -->
+        <TextView
+            android:id="@+id/integration_stats_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:textColor="#58A6FF"
+            android:textSize="12sp" />
+
+        <!-- ── Bottom instructions ────────────────────────────────────── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:paddingBottom="16dp"
+            android:gravity="center_horizontal"
+            android:text="Same passphrase → 🔒 clear audio\nWrong passphrase → 👽 alien speech\nEmpty passphrase → no encryption (raw PCM)"
+            android:textAlignment="center"
+            android:textColor="#484F58"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>

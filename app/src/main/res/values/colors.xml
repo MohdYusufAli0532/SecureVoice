@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ── Material 3 Color Tokens ─────────────────────────────────────── -->
+
+    <!-- Primary: Secure green -->
+    <color name="md_theme_dark_primary">#7DDCA0</color>
+    <color name="md_theme_dark_onPrimary">#003920</color>
+    <color name="md_theme_dark_primaryContainer">#005230</color>
+    <color name="md_theme_dark_onPrimaryContainer">#99F9BA</color>
+
+    <!-- Secondary: Cool teal -->
+    <color name="md_theme_dark_secondary">#A0CFD4</color>
+    <color name="md_theme_dark_onSecondary">#00363A</color>
+    <color name="md_theme_dark_secondaryContainer">#1F4D52</color>
+    <color name="md_theme_dark_onSecondaryContainer">#BCF0F0</color>
+
+    <!-- Tertiary: Soft purple -->
+    <color name="md_theme_dark_tertiary">#C4C0FF</color>
+    <color name="md_theme_dark_onTertiary">#2D2D7A</color>
+    <color name="md_theme_dark_tertiaryContainer">#444492</color>
+    <color name="md_theme_dark_onTertiaryContainer">#E2DFFF</color>
+
+    <!-- Error: Alien red -->
+    <color name="md_theme_dark_error">#FFB4AB</color>
+    <color name="md_theme_dark_onError">#690005</color>
+    <color name="md_theme_dark_errorContainer">#93000A</color>
+    <color name="md_theme_dark_onErrorContainer">#FFDAD6</color>
+
+    <!-- Surface: Deep dark backgrounds -->
+    <color name="md_theme_dark_surface">#0D1117</color>
+    <color name="md_theme_dark_onSurface">#E6EDF3</color>
+    <color name="md_theme_dark_surfaceVariant">#161B22</color>
+    <color name="md_theme_dark_onSurfaceVariant">#C4C8D0</color>
+    <color name="md_theme_dark_surfaceContainer">#1C2128</color>
+    <color name="md_theme_dark_surfaceContainerHigh">#21262D</color>
+    <color name="md_theme_dark_surfaceContainerHighest">#2D333B</color>
+
+    <!-- Outline -->
+    <color name="md_theme_dark_outline">#30363D</color>
+    <color name="md_theme_dark_outlineVariant">#484F58</color>
+
+    <!-- Light theme (fallback) -->
+    <color name="md_theme_light_primary">#006D3C</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#99F9BA</color>
+    <color name="md_theme_light_onPrimaryContainer">#00210F</color>
+    <color name="md_theme_light_surface">#FDFDF5</color>
+    <color name="md_theme_light_onSurface">#1A1C19</color>
+    <color name="md_theme_light_surfaceVariant">#E0E8DE</color>
+    <color name="md_theme_light_onSurfaceVariant">#434846</color>
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_outline">#74796E</color>
+
+    <!-- ── Semantic colors ─────────────────────────────────────────────── -->
+    <color name="secure_green">#238636</color>
+    <color name="secure_green_surface">#0D2818</color>
+    <color name="secure_green_text">#3FB950</color>
+
+    <color name="alien_red">#DA3633</color>
+    <color name="alien_red_surface">#2D1214</color>
+    <color name="alien_red_text">#F85149</color>
+
+    <color name="call_accept">#238636</color>
+    <color name="call_accept_pressed">#1A7F37</color>
+    <color name="call_reject">#DA3633</color>
+    <color name="call_reject_pressed">#B62324</color>
+
+    <color name="mute_active">#DA3633</color>
+    <color name="mute_inactive">#30363D</color>
+
+    <!-- ── Passphrase strength ─────────────────────────────────────────── -->
+    <color name="strength_weak">#F85149</color>
+    <color name="strength_medium">#D29922</color>
+    <color name="strength_strong">#3FB950</color>
+
+    <!-- ── Bottom nav ──────────────────────────────────────────────────── -->
+    <color name="nav_indicator">#005230</color>
+</resources>

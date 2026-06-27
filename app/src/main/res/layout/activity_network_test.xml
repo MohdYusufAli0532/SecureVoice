@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Layout for NetworkTestActivity — raw UDP audio streaming test.
+    Dark-themed design consistent with LoopbackTestActivity.
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <!-- ── Header ─────────────────────────────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="📡 SecureVoice"
+            android:textColor="#E6EDF3"
+            android:textSize="28sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="sans-serif-light"
+            android:text="UDP Network Audio Test"
+            android:textColor="#8B949E"
+            android:textSize="14sp" />
+
+        <!-- ── Divider: Sender section ────────────────────────────────── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="SENDER"
+            android:textColor="#58A6FF"
+            android:textSize="12sp"
+            android:letterSpacing="0.15" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="6dp"
+            android:background="#21262D" />
+
+        <!-- Peer IP input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Peer IP address"
+            android:textColor="#8B949E"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/peer_ip_input"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/input_background"
+            android:fontFamily="monospace"
+            android:hint="192.168.1.100"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="#E6EDF3"
+            android:textColorHint="#484F58"
+            android:textSize="16sp" />
+
+        <!-- Peer Port input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Peer port"
+            android:textColor="#8B949E"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/peer_port_input"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/input_background"
+            android:fontFamily="monospace"
+            android:hint="5004"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="#E6EDF3"
+            android:textColorHint="#484F58"
+            android:textSize="16sp" />
+
+        <!-- Send button -->
+        <Button
+            android:id="@+id/btn_send"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/btn_send_background"
+            android:fontFamily="sans-serif-medium"
+            android:text="🎤  Send Audio"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+        <!-- ── Divider: Receiver section ──────────────────────────────── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="RECEIVER"
+            android:textColor="#3FB950"
+            android:textSize="12sp"
+            android:letterSpacing="0.15" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="6dp"
+            android:background="#21262D" />
+
+        <!-- Local Port input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Local port"
+            android:textColor="#8B949E"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/local_port_input"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/input_background"
+            android:fontFamily="monospace"
+            android:hint="5004"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="#E6EDF3"
+            android:textColorHint="#484F58"
+            android:textSize="16sp" />
+
+        <!-- Receive button -->
+        <Button
+            android:id="@+id/btn_receive"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/btn_receive_background"
+            android:fontFamily="sans-serif-medium"
+            android:text="🔊  Receive Audio"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+        <!-- ── Stop button ────────────────────────────────────────────── -->
+        <Button
+            android:id="@+id/btn_stop_network"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/btn_stop_background"
+            android:enabled="false"
+            android:fontFamily="sans-serif-medium"
+            android:text="⏹  Stop"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+        <!-- ── Status ─────────────────────────────────────────────────── -->
+        <TextView
+            android:id="@+id/network_status_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:fontFamily="sans-serif"
+            android:text="Ready"
+            android:textColor="#8B949E"
+            android:textSize="18sp" />
+
+        <!-- ── Live packet stats ──────────────────────────────────────── -->
+        <TextView
+            android:id="@+id/stats_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="monospace"
+            android:text="📊 Sent: 0  |  Recv: 0  |  Dropped: 0"
+            android:textColor="#58A6FF"
+            android:textSize="13sp" />
+
+        <!-- ── Bottom hint ────────────────────────────────────────────── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:paddingBottom="16dp"
+            android:gravity="center_horizontal"
+            android:text="Both phones must be on the same Wi-Fi network.\nPhone A: Receive  |  Phone B: Send (to A's IP)"
+            android:textAlignment="center"
+            android:textColor="#484F58"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>

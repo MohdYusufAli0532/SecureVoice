@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Layout for LoopbackTestActivity — encrypted audio loopback test.
+    Dark-themed, production-quality design using SecureVoice brand colours.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <!-- ── App title ──────────────────────────────────────────────────── -->
+    <TextView
+        android:id="@+id/title_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="🔒 SecureVoice"
+        android:textColor="#E6EDF3"
+        android:textSize="28sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="sans-serif-light"
+        android:text="Encrypted Audio Loopback Test"
+        android:textColor="#8B949E"
+        android:textSize="14sp" />
+
+    <!-- ── Passphrase input ───────────────────────────────────────────── -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:hint="Shared passphrase"
+        android:textColorHint="#8B949E">
+
+        <EditText
+            android:id="@+id/passphrase_input"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/input_background"
+            android:fontFamily="monospace"
+            android:importantForAutofill="no"
+            android:inputType="textPassword"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="#E6EDF3"
+            android:textSize="16sp" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- ── Key fingerprint display ────────────────────────────────────── -->
+    <TextView
+        android:id="@+id/fingerprint_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="monospace"
+        android:text="🔑 Key: --------"
+        android:textColor="#58A6FF"
+        android:textSize="16sp" />
+
+    <!-- ── Buttons ────────────────────────────────────────────────────── -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_start"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_start_background"
+            android:fontFamily="sans-serif-medium"
+            android:text="▶  Start Loopback"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btn_stop"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_stop_background"
+            android:enabled="false"
+            android:fontFamily="sans-serif-medium"
+            android:text="⏹  Stop"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <!-- ── Status indicator ───────────────────────────────────────────── -->
+    <TextView
+        android:id="@+id/status_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:fontFamily="sans-serif"
+        android:text="Ready"
+        android:textColor="#8B949E"
+        android:textSize="18sp" />
+
+    <!-- ── Info text at bottom ─────────────────────────────────────────── -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="bottom|center_horizontal"
+        android:paddingBottom="24dp"
+        android:text="Speak into the mic to hear encrypted→decrypted loopback.\nNo network is used — all processing is local."
+        android:textAlignment="center"
+        android:textColor="#484F58"
+        android:textSize="12sp" />
+
+</LinearLayout>

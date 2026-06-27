@@ -1,0 +1,27 @@
+{
+  "rules": {
+    "calls": {
+      // Auto-delete call records older than 60 seconds
+      // NOTE: Firebase RTDB doesn't natively support TTL.
+      // Use a Cloud Function or scheduled cleanup instead.
+      // This file documents the intended cleanup rule.
+      //
+      // Option A: Cloud Function (recommended)
+      //   exports.cleanupCalls = functions.pubsub
+      //     .schedule('every 1 minutes').onRun(async () => {
+      //       const cutoff = Date.now() - 60000;
+      //       const snapshot = await admin.database()
+      //         .ref('calls')
+      //         .orderByChild('timestamp')
+      //         .endAt(cutoff)
+      //         .once('value');
+      //       const updates = {};
+      //       snapshot.forEach(child => { updates[child.key] = null; });
+      //       return admin.database().ref('calls').update(updates);
+      //     });
+      //
+      // Option B: Client-side cleanup on app start
+      //   See CallManager.cleanupOldCalls()
+    }
+  }
+}

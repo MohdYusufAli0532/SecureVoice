@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="alien_red">#DA3633</color>
+    <color name="alien_red_surface">#2D1214</color>
+    <color name="alien_red_text">#F85149</color>
+    <color name="call_accept">#238636</color>
+    <color name="call_accept_pressed">#1A7F37</color>
+    <color name="call_reject">#DA3633</color>
+    <color name="call_reject_pressed">#B62324</color>
+    <color name="md_theme_dark_error">#FFB4AB</color>
+    <color name="md_theme_dark_errorContainer">#93000A</color>
+    <color name="md_theme_dark_onError">#690005</color>
+    <color name="md_theme_dark_onErrorContainer">#FFDAD6</color>
+    <color name="md_theme_dark_onPrimary">#003920</color>
+    <color name="md_theme_dark_onPrimaryContainer">#99F9BA</color>
+    <color name="md_theme_dark_onSecondary">#00363A</color>
+    <color name="md_theme_dark_onSecondaryContainer">#BCF0F0</color>
+    <color name="md_theme_dark_onSurface">#E6EDF3</color>
+    <color name="md_theme_dark_onSurfaceVariant">#C4C8D0</color>
+    <color name="md_theme_dark_onTertiary">#2D2D7A</color>
+    <color name="md_theme_dark_onTertiaryContainer">#E2DFFF</color>
+    <color name="md_theme_dark_outline">#30363D</color>
+    <color name="md_theme_dark_outlineVariant">#484F58</color>
+    <color name="md_theme_dark_primary">#7DDCA0</color>
+    <color name="md_theme_dark_primaryContainer">#005230</color>
+    <color name="md_theme_dark_secondary">#A0CFD4</color>
+    <color name="md_theme_dark_secondaryContainer">#1F4D52</color>
+    <color name="md_theme_dark_surface">#0D1117</color>
+    <color name="md_theme_dark_surfaceContainer">#1C2128</color>
+    <color name="md_theme_dark_surfaceContainerHigh">#21262D</color>
+    <color name="md_theme_dark_surfaceContainerHighest">#2D333B</color>
+    <color name="md_theme_dark_surfaceVariant">#161B22</color>
+    <color name="md_theme_dark_tertiary">#C4C0FF</color>
+    <color name="md_theme_dark_tertiaryContainer">#444492</color>
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_onPrimaryContainer">#00210F</color>
+    <color name="md_theme_light_onSurface">#1A1C19</color>
+    <color name="md_theme_light_onSurfaceVariant">#434846</color>
+    <color name="md_theme_light_outline">#74796E</color>
+    <color name="md_theme_light_primary">#006D3C</color>
+    <color name="md_theme_light_primaryContainer">#99F9BA</color>
+    <color name="md_theme_light_surface">#FDFDF5</color>
+    <color name="md_theme_light_surfaceVariant">#E0E8DE</color>
+    <color name="mute_active">#DA3633</color>
+    <color name="mute_inactive">#30363D</color>
+    <color name="nav_indicator">#005230</color>
+    <color name="secure_green">#238636</color>
+    <color name="secure_green_surface">#0D2818</color>
+    <color name="secure_green_text">#3FB950</color>
+    <color name="strength_medium">#D29922</color>
+    <color name="strength_strong">#3FB950</color>
+    <color name="strength_weak">#F85149</color>
+    <string name="about_text">SecureVoice v0.2.0\nEncrypted VoIP · AES-256-GCM\nPBKDF2-SHA256 · 100K iterations\n\nWrong key = alien speech 👽</string>
+    <string name="alien_style_both">Both (Enhanced)</string>
+    <string name="alien_style_inversion">Frequency Inversion</string>
+    <string name="alien_style_static">Static Noise</string>
+    <string name="app_name">SecureVoice</string>
+    <string name="btn_accept">Accept</string>
+    <string name="btn_end_call">End Call</string>
+    <string name="btn_mute">Mute</string>
+    <string name="btn_panic_wipe">🚨  PANIC — Wipe All Keys</string>
+    <string name="btn_reject">Reject</string>
+    <string name="btn_save_key">Save Key</string>
+    <string name="btn_secure_call">🔒  Secure Call</string>
+    <string name="btn_speaker">Speaker</string>
+    <string name="btn_unmute">Unmute</string>
+    <string name="call_alien">👽 ALIEN MODE — NO VALID KEY</string>
+    <string name="call_connecting">Connecting…</string>
+    <string name="call_duration_format">%02d:%02d</string>
+    <string name="call_secure">🔒 SECURE CALL</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="dialer_subtitle">Encrypted Voice Calls</string>
+    <string name="dialer_title">SecureVoice</string>
+    <string name="error_empty_id">Enter a device ID</string>
+    <string name="error_empty_passphrase">Enter a passphrase</string>
+    <string name="error_no_wifi">Not connected to Wi-Fi</string>
+    <string name="gcm_defaultSenderId" translatable="false">590852407608</string>
+    <string name="google_api_key" translatable="false">AIzaSyCjS_kVT8y_QYCJYyu00x_-s6G326aB_Mo</string>
+    <string name="google_app_id" translatable="false">1:590852407608:android:fbe8f1a8b59dc01b99c1cd</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCjS_kVT8y_QYCJYyu00x_-s6G326aB_Mo</string>
+    <string name="google_storage_bucket" translatable="false">voice-7a5ed.firebasestorage.app</string>
+    <string name="hint_device_id">Friend\'s Device ID</string>
+    <string name="hint_key_alias">Key name (e.g. "Alice")</string>
+    <string name="hint_key_passphrase">Passphrase for this key</string>
+    <string name="hint_passphrase">Shared passphrase</string>
+    <string name="incoming_call_from">Call from</string>
+    <string name="incoming_call_title">Incoming Secure Call</string>
+    <string name="key_deleted">Key deleted: %s</string>
+    <string name="key_saved">Key saved: %s</string>
+    <string name="keys_title">Saved Keys</string>
+    <string name="keys_wiped">All keys destroyed</string>
+    <string name="label_about">About</string>
+    <string name="label_alien_mode_style">Alien Mode Effect</string>
+    <string name="label_device_id">Your Device ID</string>
+    <string name="label_device_id_hint">Share this with your contacts</string>
+    <string name="label_fingerprint">Key Fingerprint</string>
+    <string name="label_no_saved_keys">No saved keys</string>
+    <string name="label_saved_keys">Or use a saved key:</string>
+    <string name="label_udp_port">Default UDP Port</string>
+    <string name="label_your_device_id">Your Device ID</string>
+    <string name="nav_dialer">Dialer</string>
+    <string name="nav_keys">Keys</string>
+    <string name="nav_settings">Settings</string>
+    <string name="panic_cancel">Cancel</string>
+    <string name="panic_confirm">WIPE EVERYTHING</string>
+    <string name="panic_dialog_message">This will permanently destroy ALL saved keys and the master encryption key. This action cannot be undone.</string>
+    <string name="panic_dialog_title">⚠️ Wipe All Keys?</string>
+    <string name="project_id" translatable="false">voice-7a5ed</string>
+    <string name="settings_title">Settings</string>
+    <string name="strength_medium">Medium</string>
+    <string name="strength_strong">Strong</string>
+    <string name="strength_weak">Weak</string>
+    <string name="swipe_to_delete">Swipe to delete</string>
+    <style name="Theme.SecureVoice" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_theme_dark_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_dark_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_dark_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_dark_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/md_theme_dark_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_dark_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_dark_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_dark_onSecondaryContainer</item>
+        <item name="colorTertiary">@color/md_theme_dark_tertiary</item>
+        <item name="colorOnTertiary">@color/md_theme_dark_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/md_theme_dark_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/md_theme_dark_onTertiaryContainer</item>
+        <item name="colorError">@color/md_theme_dark_error</item>
+        <item name="colorOnError">@color/md_theme_dark_onError</item>
+        <item name="colorErrorContainer">@color/md_theme_dark_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/md_theme_dark_onErrorContainer</item>
+        <item name="colorSurface">@color/md_theme_dark_surface</item>
+        <item name="colorOnSurface">@color/md_theme_dark_onSurface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_dark_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_dark_onSurfaceVariant</item>
+        <item name="colorOutline">@color/md_theme_dark_outline</item>
+
+        <item name="android:statusBarColor">@color/md_theme_dark_surface</item>
+        <item name="android:navigationBarColor">@color/md_theme_dark_surfaceContainer</item>
+        <item name="android:windowBackground">@color/md_theme_dark_surface</item>
+    </style>
+    <style name="Theme.SecureVoice.IncomingCall" parent="Theme.SecureVoice">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
